@@ -3,5 +3,10 @@
     "id": "anniversary",
     "name": "ときの記念日",
     "description": "その日に起きた出来事を、暦をたどって紹介します。"
+  },
+  {
+    "id": "oboegaki",
+    "name": "探索覚書",
+    "description": "気になった事柄を調べ、得た知見や考察を整理した覚書です。"
   }
 ]
